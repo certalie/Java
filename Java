@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пример JavaScript</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        button { padding: 10px 20px; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+<h1>Пример JavaScript</h1>
+
+<!-- Кнопка, на которую будем реагировать -->
+<button id="myButton">Нажми меня</button>
+
+<script>
+// 1️⃣ Выводим сообщение в консоль
+console.log('Hello, World!');
+
+// 2️⃣ Функция, вызываемая при клике на кнопку
+function showAlert() {
+    alert('Привет! Вы нажали кнопку.');
+}
+
+// 3️⃣ Находим кнопку в DOM и назначаем обработчик события
+const btn = document.getElementById('myButton');
+btn.addEventListener('click', showAlert);
+</script>
+
+</body>
+</html>
